@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMW History - Legendary Models</title>
+    <link rel="stylesheet" href="style.css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <script src="script.js/script.js" defer></script>
+</head>
+<body>
+    <header class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">BMW History</h1>
+            <p class="hero-subtitle">Discover the legendary models that shaped automotive history</p>
+        </div>
+        <div class="hero-image">
+            <img src="img/bmwlogo.png" alt="BMW Logo" class="bmw-logo">
+        </div>
+    </header>
+
+    <nav class="navigation">
+        <ul class="nav-list">
+            <li><a href="#classic-era" class="nav-link">Classic Era</a></li>
+            <li><a href="#racing-heritage" class="nav-link">Racing Heritage</a></li>
+            <li><a href="#modern-legend" class="nav-link">Modern Legends</a></li>
+            <li><a href="#future" class="nav-link">Future</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="classic-era" class="model-section">
+            <h2 class="section-title">Classic Era (1920s-1970s)</h2>
+            <div class="models-grid">
+                <div class="model-card">
+                    <div class="model-image">
+                        <img src="img/bmw-328.jpg" alt="BMW 328 Roadster" class="model-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="placeholder-image" style="display: none;">BMW 328</div>
+                    </div>
+                    <div class="model-info">
+                        <h3>BMW 328 (1936-1940)</h3>
+                        <p>The BMW 328 was a sports car that dominated racing in the late 1930s. With its lightweight construction and powerful inline-6 engine, it became one of the most successful pre-war sports cars.</p>
+                        <button class="learn-more-btn" onclick="showModelDetails('328')">Learn More</button>
+                    </div>
+                </div>
+
+                <div class="model-card">
+                    <div class="model-image">
+                        <img src="img/bmw-2002.jpg" alt="BMW 2002" class="model-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="placeholder-image" style="display: none;">BMW 2002</div>
+                    </div>
+                    <div class="model-info">
+                        <h3>BMW 2002 (1968-1976)</h3>
+                        <p>The BMW 2002 turbo was BMW's first production turbocharged car and became the foundation for the legendary 3 Series. It combined practicality with sporty performance.</p>
+                        <button class="learn-more-btn" onclick="showModelDetails('2002')">Learn More</button>
+                    </div>
+                </div>
+
+                <div class="model-card">
+                    <div class="model-image">
+                        <img src="img/bmw-e9.jpg" alt="BMW E9 Coupe" class="model-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="placeholder-image" style="display: none;">BMW E9</div>
+                    </div>
+                    <div class="model-info">
+                        <h3>BMW E9 Coupe (1968-1975)</h3>
+                        <p>The BMW E9 series included the 2800CS, 3.0CS, and 3.0CSL. These elegant coupes are considered some of the most beautiful BMWs ever made.</p>
+                        <button class="learn-more-btn" onclick="showModelDetails('E9')">Learn More</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="racing-heritage" class="model-section">
+            <h2 class="section-title">Racing Heritage (1970s-1990s)</h2>
+            <div class="models-grid">
+                <div class="model-card">
+                    <div class="model-image">
+                        <img src="img/bmw-m1.jpg" alt="BMW M1" class="model-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="placeholder-image" style="display: none;">BMW M1</div>
+                    </div>
+                    <div class="model-info">
+                        <h3>BMW M1 (1978-1981)</h3>
+                        <p>BMW's first mid-engine supercar, designed by Giorgetto Giugiaro. The M1 was built for Group 4 racing and became an icon of 1970s automotive design.</p>
+                        <button class="learn-more-btn" onclick="showModelDetails('M1')">Learn More</button>
+                    </div>
+                </div>
+
+                <div class="model-card">
+                    <div class="model-image">
+                        <img src="img/bmw-e30-m3.jpg" alt="BMW E30 M3" class="model-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="placeholder-image" style="display: none;">BMW E30 M3</div>
+                    </div>
+                    <div class="model-info">
+                        <h3>BMW E30 M3 (1986-1991)</h3>
+                        <p>The E30 M3 was built to homologate BMW's Group A racing car. With its high-revving 4-cylinder engine, it dominated touring car racing and became a legend.</p>
+                        <button class="learn-more-btn" onclick="showModelDetails('E30M3')">Learn More</button>
+                    </div>
+                </div>
+
+                <div class="model-card">
+                    <div class="model-image">
+                        <img src="img/bmw-850i.jpg" alt="BMW 850i" class="model-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="placeholder-image" style="display: none;">BMW 850i</div>
+                    </div>
+                    <div class="model-info">
+                        <h3>BMW 850i (1989-1999)</h3>
+                        <p>The BMW 8 Series was a grand tourer that showcased BMW's engineering prowess. With its V12 engine and advanced electronics, it was ahead of its time.</p>
+                        <button class="learn-more-btn" onclick="showModelDetails('850i')">Learn More</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="modern-legend" class="model-section">
+            <h2 class="section-title">Modern Legends (2000s-Present)</h2>
+            <div class="models-grid">
+                <div class="model-card">
+                    <div class="model-image">
+                        <img src="img/bmw-e46-m3.jpg" alt="BMW E46 M3" class="model-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="placeholder-image" style="display: none;">BMW E46 M3</div>
+                    </div>
+                    <div class="model-info">
+                        <h3>BMW E46 M3 (2000-2006)</h3>
+                        <p>Considered by many as the best M3 ever made, the E46 M3 featured a naturally aspirated S54 inline-6 engine and perfect balance between performance and daily usability.</p>
+                        <button class="learn-more-btn" onclick="showModelDetails('E46M3')">Learn More</button>
+                    </div>
+                </div>
+
+                <div class="model-card">
+                    <div class="model-image">
+                        <img src="img/bmw-i8.jpg" alt="BMW i8" class="model-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="placeholder-image" style="display: none;">BMW i8</div>
+                    </div>
+                    <div class="model-info">
+                        <h3>BMW i8 (2014-2020)</h3>
+                        <p>BMW's first hybrid supercar, the i8 combined a turbocharged 3-cylinder engine with electric motors to create a futuristic sports car that looked like it came from the future.</p>
+                        <button class="learn-more-btn" onclick="showModelDetails('i8')">Learn More</button>
+                    </div>
+                </div>
+
+                <div class="model-card">
+                    <div class="model-image">
+                        <img src="img/bmw-m2.jpg" alt="BMW M2" class="model-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="placeholder-image" style="display: none;">BMW M2</div>
+                    </div>
+                    <div class="model-info">
+                        <h3>BMW M2 (2016-Present)</h3>
+                        <p>The spiritual successor to the E30 M3, the M2 brings back the compact, rear-wheel-drive formula that made BMW famous, with modern technology and performance.</p>
+                        <button class="learn-more-btn" onclick="showModelDetails('M2')">Learn More</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2024 BMW History. Celebrating over 100 years of automotive excellence.</p>
+    </footer>
+
+    <!-- Modal for model details -->
+    <div id="modelModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+</body>
+</html>
